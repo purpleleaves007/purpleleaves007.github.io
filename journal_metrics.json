@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-28T07:30:07Z",
+  "updated_at": "2026-11-30T07:11:27Z",
   "requested_metric_year": 2025,
   "sources": {
     "IEEE": {
       "status": "updated",
       "metric_year": 2025,
-      "count": 12,
+      "count": 13,
       "url": "https://open.ieee.org/wp-content/uploads/IEEE-Title-List-September-2026.xlsx"
     },
     "ACM": {
@@ -16,7 +16,7 @@
     "LetPub": {
       "journals": {
         "ACM TOSN": "verified",
-        "ACM IMWUT / UbiComp": "verified"
+        "ACM IMWUT / UbiComp": "retained_previous"
       }
     }
   },
@@ -36,6 +36,14 @@
       "source_url": "https://open.ieee.org/wp-content/uploads/IEEE-Title-List-September-2026.xlsx",
       "publisher": "IEEE",
       "title": "IEEE Transactions on Dependable and Secure Computing"
+    },
+    "IEEE TCE": {
+      "jif": 9.9,
+      "metric_year": 2025,
+      "quartile": "Q1",
+      "source_url": "https://open.ieee.org/wp-content/uploads/IEEE-Title-List-September-2026.xlsx",
+      "publisher": "IEEE",
+      "title": "IEEE Transactions on Consumer Electronics"
     },
     "IEEE TCCN": {
       "jif": 8.0,
