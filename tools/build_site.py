@@ -26,11 +26,13 @@ def extract_list(start):
  frag=SRC[SRC.index(start):];return re.findall(r'<li>(.*?)</li>',frag[frag.index('<ul>'):frag.index('</ul>')],re.S)
 confs=extract_list('<h2 id="-conferences"'); journals=extract_list('<h2 id="-journals"')
 SHORTS=[('Beyond Physical','ACM IMWUT / UbiComp','Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies'),('Breaking Coordinate','ACM MobiCom','ACM Annual International Conference on Mobile Computing and Networking'),('AirKey:','ACM MM','ACM International Conference on Multimedia'),('STAR:','NeurIPS','Conference on Neural Information Processing Systems · Datasets and Benchmarks Track'),('Wi-CBR:','AAAI','AAAI Conference on Artificial Intelligence'),('DiffLoc:','USENIX Security','34th USENIX Security Symposium'),('CamLoPa:','IEEE S&P','IEEE Symposium on Security and Privacy'),('A Lightweight','UbiComp Adjunct','Companion of the ACM International Joint Conference on Pervasive and Ubiquitous Computing'),('A Watermark','IEEE ICME','IEEE International Conference on Multimedia & Expo'),('Hidden WiFi','ACM MobiCom','ACM Annual International Conference on Mobile Computing and Networking'),('FacialPulse:','ACM MM','ACM International Conference on Multimedia'),('Mitigating label','IEEE ICME','IEEE International Conference on Multimedia & Expo'),('Real-time vital','IEEE BIBM','IEEE International Conference on Bioinformatics and Biomedicine'),('Wifi-based real','IEEE GLOBECOM','IEEE Global Communications Conference')]
-JS=[('Journal on Selected','IEEE JSAC'),('Dependable and Secure','IEEE TDSC'),('Cognitive Communications','IEEE TCCN'),('Sensor Networks','ACM TOSN'),('Affective Computing','IEEE TAFFC'),('Human-Machine','IEEE THMS'),('Internet of Things','IEEE IoT-J'),('Information Forensics','IEEE TIFS'),('Mobile Computing','IEEE TMC'),('Circuits and Systems','IEEE TCSVT'),('Instrumentation','IEEE TIM'),('Computational Social','IEEE TCSS'),('Computational Intelligence Magazine','IEEE CIM')]
+JS=[('Journal on Selected','IEEE JSAC'),('Dependable and Secure','IEEE TDSC'),('Cognitive Communications','IEEE TCCN'),('Consumer Electronics','IEEE TCE'),('Sensor Networks','ACM TOSN'),('Affective Computing','IEEE TAFFC'),('Human-Machine','IEEE THMS'),('Internet of Things','IEEE IoT-J'),('Information Forensics','IEEE TIFS'),('Mobile Computing','IEEE TMC'),('Circuits and Systems','IEEE TCSVT'),('Instrumentation','IEEE TIM'),('Computational Social','IEEE TCSS'),('Computational Intelligence Magazine','IEEE CIM')]
 records=[]
 for index,li in enumerate(confs+journals):
  a=re.search(r'<a href="([^"]+)">(.*?)</a>',li,re.S)
+ unlinked=re.search(r'<span class="publication-title">(.*?)</span>',li,re.S)
  if a:url,title=a.group(1),plain(a.group(2));tail=li[a.end():]
+ elif unlinked:url,title='',plain(unlinked.group(1));tail=li[unlinked.end():]
  else:title=plain(li).split(', Baichuan Wu')[0];url='';tail=li[len(title):]
  venuehtml=list(re.finditer(r'<strong>(.*?)</strong>',li,re.S))[-1]
  venue=plain(venuehtml.group(1));yearmatch=re.search(r'20\d{2}',venue);year=yearmatch.group() if yearmatch else ''
@@ -50,6 +52,7 @@ for index,li in enumerate(confs+journals):
  authorhtml=tail[:tail.rfind('<strong>')].strip(' ,.\n\t');authors=re.sub(r'\s+', ' ', plain(authorhtml)).strip(' ,.');authors=re.sub(r',\s*', ', ', authors)
  award='winner' if title.startswith('WiGRUNT:') else 'nominee' if title.startswith('A Watermark') else ''
  notes=[]
+ if metrics=='Accepted':notes.append('Accepted')
  if 'Short Paper' in plain(li):notes.append('Short paper')
  if 'Demo' in plain(li):notes.append('Demo')
  if 'Spotlight' in metrics:notes.append('Spotlight')
