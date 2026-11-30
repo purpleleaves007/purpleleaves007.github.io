@@ -37,6 +37,14 @@
       "publisher": "IEEE",
       "title": "IEEE Transactions on Dependable and Secure Computing"
     },
+    "IEEE TCE": {
+      "jif": 9.9,
+      "metric_year": 2025,
+      "quartile": "Q1",
+      "source_url": "https://open.ieee.org/wp-content/uploads/IEEE-Title-List-September-2026-CAPES.pdf",
+      "publisher": "IEEE",
+      "title": "IEEE Transactions on Consumer Electronics"
+    },
     "IEEE TCCN": {
       "jif": 8.0,
       "metric_year": 2025,

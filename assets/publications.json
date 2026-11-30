@@ -327,7 +327,14 @@
     "core_rank": "",
     "core_edition": "",
     "core_source_url": "",
-    "journal_metrics": null,
+    "journal_metrics": {
+      "jif": 9.9,
+      "metric_year": 2025,
+      "quartile": "Q1",
+      "source_url": "https://open.ieee.org/wp-content/uploads/IEEE-Title-List-September-2026-CAPES.pdf",
+      "publisher": "IEEE",
+      "title": "IEEE Transactions on Consumer Electronics"
+    },
     "venue_group": "specialist",
     "venue_group_label": "Tier 4",
     "contribution_format": "Full Research"

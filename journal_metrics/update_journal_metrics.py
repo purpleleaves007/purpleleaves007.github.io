@@ -20,6 +20,7 @@ NS={'m':'http://schemas.openxmlformats.org/spreadsheetml/2006/main'}
 # Exact publisher acronyms prevent title similarity from matching the wrong journal.
 IEEE_IDS={
  'IEEE JSAC':'J-SAC','IEEE TDSC':'T-DSC','IEEE TCCN':'T-CCN',
+ 'IEEE TCE':'T-CE',
  'IEEE TAFFC':'T-AFFC','IEEE THMS':'T-HMS','IEEE IoT-J':'J-IOT',
  'IEEE TIFS':'T-IFS','IEEE TMC':'T-MC','IEEE TCSVT':'T-CSVT',
  'IEEE TIM':'T-IM','IEEE TCSS':'T-CSS','IEEE CIM':'M-CI',
