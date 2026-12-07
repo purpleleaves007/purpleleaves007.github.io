@@ -311,7 +311,7 @@
   },
   {
     "title": "WiIDD: Imbalance-Aware Domain Calibration for Wi-Fi Gesture Recognition in Various Consumer Device Scenarios",
-    "url": "",
+    "url": "https://ieeexplore.ieee.org/abstract/document/11822138/",
     "venue": "IEEE Transactions on Consumer Electronics",
     "short": "IEEE TCE",
     "year": "2026",
@@ -321,9 +321,7 @@
     "impact": "",
     "authors": "Peng Zhao, Jinyang Huang, Sirui Zhao, Xiang Zhang, Bei He, Huan Yan, Zhi Liu, Meng Li, Xiaokang Zhou",
     "award": "",
-    "notes": [
-      "Accepted"
-    ],
+    "notes": [],
     "core_rank": "",
     "core_edition": "",
     "core_source_url": "",
