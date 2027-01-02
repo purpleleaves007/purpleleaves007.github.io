@@ -5,8 +5,8 @@
   "source": "Google Scholar",
   "retrieved_via": "SerpApi",
   "profile_url": "https://scholar.google.com/citations?user=mz4NUCAAAAAJ&hl=en",
-  "citedby": 1378,
-  "citedby5y": 1354,
+  "citedby": 1384,
+  "citedby5y": 1326,
   "hindex": 20,
   "hindex5y": 20,
   "i10index": 25,
@@ -19,7 +19,8 @@
     "2023": 89,
     "2024": 184,
     "2025": 533,
-    "2026": 436
+    "2026": 437,
+    "2027": 10
   },
-  "updated_at": "2027-01-01T16:42:55Z"
+  "updated_at": "2027-01-02T15:20:53Z"
 }
